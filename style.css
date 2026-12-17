@@ -1,0 +1,48 @@
+@charset "utf-8";
+
+body {
+	background-color:lemonchiffon;}
+	h1 {
+	text-decoration: underline wavy #B3DEC1 5px;
+	text-color: #94C5CC;
+	text-shadow: 2px 2px 5px #B3DEC1;
+  letter-spacing: 1px;
+	  font-family: "Palatino Linotype";
+	font-size: 80px;
+		
+}
+<style>
+body {
+  margin: 0;
+  padding: 0;
+}
+
+h2, p {
+  margin: 10px;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color:#C6E0FF;
+;
+}
+
+ul li {
+  float: left;
+}
+
+ul li a {
+  display: block;
+  color: #00416A;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+ul li a:hover {
+  background-color:#C6E0FF;
+}
+<style>
